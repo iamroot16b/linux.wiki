@@ -33,3 +33,5 @@ memory — 이 서브시스템은 cgroup의 작업에서 사용되는 메모리�
 net_cls — 이 서브시스템은 Linux 트래픽 컨트롤러 (tc)가 특정 cgroup 작업에서 발생하는 패킷을 식별하게 하는 클래식 식별자 (classid)를 사용하여 네트워크 패킷에 태그를 지정합니다.
 
 ns — namespace 서브시스템
+
+출처 - https://access.redhat.com/documentation/ko-kr/red_hat_enterprise_linux/6/html/resource_management_guide/ch01
